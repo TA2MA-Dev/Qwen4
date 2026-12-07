@@ -1,0 +1,16 @@
+name: Qwen4
+id: ari:cloud:compass:06b1f601-7439-4e2a-afac-fed0c1d5a3dc:component/20fdc381-286b-4e23-8a2a-e628d96bb4e4/12371d27-b2a0-4767-980b-71f3c0d90b4b
+description: Qwen4 is the foundation model developed by Qwen Team, Alibaba Group.
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/TA2MA-Dev/Qwen4
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
